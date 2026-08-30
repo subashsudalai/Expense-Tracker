@@ -1,0 +1,23 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "A lightweight expense tracking application",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -c-1 -o",
+    "build:android": "cordova build android --release",
+    "dev:android": "cordova run android",
+    "cordova:init": "cordova create ExpenseTrackerApp com.expensetracker.app 'Expense Tracker' && cp index.html ExpenseTrackerApp/www/ && cp script.js ExpenseTrackerApp/www/ && cp style.css ExpenseTrackerApp/www/ && cp manifest.json ExpenseTrackerApp/www/ && cp sw.js ExpenseTrackerApp/www/ && cp app-init.js ExpenseTrackerApp/www/"
+  },
+  "keywords": [
+    "expense",
+    "tracker",
+    "budget",
+    "finance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

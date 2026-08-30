@@ -1,0 +1,2603 @@
+/* ==========================================
+   EXPENSE TRACKER
+   COMPLETE CSS
+========================================== */
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+:root {
+
+    --background: #f4f6f9;
+
+    --card: #ffffff;
+
+    --text: #172033;
+
+    --muted: #70798b;
+
+    --border: #e1e5eb;
+
+    --primary: #111827;
+
+    --success: #16845b;
+
+    --danger: #c0392b;
+
+}
+
+
+body {
+
+    margin: 0;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background:
+        var(--background);
+
+    color:
+        var(--text);
+
+    transition:
+        background .25s,
+        color .25s;
+
+}
+
+
+button,
+input,
+select,
+textarea {
+
+    font-family: inherit;
+
+}
+
+
+button {
+
+    cursor: pointer;
+
+}
+
+
+/* ==========================================
+   APP
+========================================== */
+
+.app {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    min-height: 100vh;
+
+    padding-bottom: 100px;
+
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 28px 20px;
+
+}
+
+
+.header h1 {
+
+    margin: 0;
+
+    font-size: 30px;
+
+}
+
+
+.header p {
+
+    margin: 6px 0 0;
+
+    color:
+        var(--muted);
+
+}
+
+
+.profile-button {
+
+    width: 45px;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+    font-size: 20px;
+
+}
+
+
+/* ==========================================
+   PAGES
+========================================== */
+
+.page-section {
+
+    display: none;
+
+    padding: 0 20px;
+
+}
+
+
+.active-section {
+
+    display: block;
+
+}
+
+
+.page-heading {
+
+    margin:
+        10px 0 20px;
+
+}
+
+
+.page-heading h2 {
+
+    margin-bottom: 5px;
+
+    font-size: 28px;
+
+}
+
+
+.page-heading p {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* ==========================================
+   WELCOME
+========================================== */
+
+.welcome-card {
+
+    background:
+        linear-gradient(
+            135deg,
+            #111827,
+            #293548
+        );
+
+    color: white;
+
+    border-radius: 22px;
+
+    padding: 28px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.welcome-card h2 {
+
+    margin:
+        8px 0;
+
+}
+
+
+.welcome-card p {
+
+    line-height: 1.6;
+
+}
+
+
+.small-label {
+
+    font-size: 11px;
+
+    letter-spacing: 1.5px;
+
+    opacity: .7;
+
+}
+
+
+/* ==========================================
+   SUMMARY
+========================================== */
+
+.summary {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 12px;
+
+}
+
+
+.summary-card {
+
+    background:
+        var(--card);
+
+    padding: 20px;
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 4px 18px
+        rgba(0,0,0,.04);
+
+}
+
+
+.summary-card span {
+
+    display: block;
+
+    color:
+        var(--muted);
+
+    font-size: 13px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.summary-card strong {
+
+    font-size: 23px;
+
+}
+
+
+/* ==========================================
+   BUDGET
+========================================== */
+
+.budget-card {
+
+    background:
+        var(--card);
+
+    margin-top: 15px;
+
+    padding: 18px;
+
+    border-radius: 17px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+}
+
+
+.budget-card span {
+
+    display: block;
+
+    color:
+        var(--muted);
+
+    font-size: 13px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.budget-card strong {
+
+    font-size: 20px;
+
+}
+
+
+/* ==========================================
+   ADD BUTTON
+========================================== */
+
+.add-expense {
+
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 17px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background:
+        var(--primary);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+}
+
+
+/* ==========================================
+   SECTION
+========================================== */
+
+.section {
+
+    margin-top: 30px;
+
+}
+
+
+.section-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+
+.section-title h2 {
+
+    margin: 0;
+
+}
+
+
+.section-title span {
+
+    color:
+        var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+.text-button {
+
+    background: none;
+
+    border: none;
+
+    color:
+        #4f6485;
+
+}
+
+
+/* ==========================================
+   CATEGORY
+========================================== */
+
+.categories {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+
+}
+
+
+.category-card {
+
+    background:
+        var(--card);
+
+    padding: 18px;
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 4px 18px
+        rgba(0,0,0,.04);
+
+}
+
+
+.category-icon {
+
+    font-size: 25px;
+
+}
+
+
+.category-card h3 {
+
+    margin:
+        10px 0 5px;
+
+}
+
+
+.category-card p {
+
+    margin: 0;
+
+    font-weight: bold;
+
+}
+
+
+/* ==========================================
+   SEARCH
+========================================== */
+
+.search-box {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    width: 100%;
+
+    margin-bottom: 14px;
+
+}
+
+
+.search-icon {
+
+    position: absolute;
+
+    left: 14px;
+
+    pointer-events: none;
+
+    font-size: 17px;
+
+}
+
+
+.search-box input {
+
+    width: 100%;
+
+    height: 50px;
+
+    padding:
+        0 45px 0 45px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 13px;
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+    font-size: 15px;
+
+    outline: none;
+
+}
+
+
+.search-box input:focus {
+
+    border-color:
+        #64748b;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(100,116,139,.12);
+
+}
+
+
+.clear-search {
+
+    position: absolute;
+
+    right: 10px;
+
+    width: 30px;
+
+    height: 30px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        #e5e7eb;
+
+    color:
+        #374151;
+
+    font-size: 18px;
+
+    display: none;
+
+}
+
+
+/* ==========================================
+   FILTERS
+========================================== */
+
+.filters {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 10px;
+
+}
+
+
+.filters select,
+.report-selector select {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 11px;
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================
+   SEARCH INFO
+========================================== */
+
+.search-result-info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin:
+        14px 2px;
+
+    color:
+        var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+.search-result-info button {
+
+    border: none;
+
+    background: none;
+
+    color:
+        #52647e;
+
+    font-weight: bold;
+
+}
+
+
+/* ==========================================
+   FILTER TOTAL
+========================================== */
+
+.filtered-total {
+
+    margin:
+        15px 0;
+
+    padding: 17px;
+
+    background:
+        var(--card);
+
+    border-radius: 15px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+
+.filtered-total span {
+
+    color:
+        var(--muted);
+
+}
+
+
+.filtered-total strong {
+
+    font-size: 20px;
+
+}
+
+
+/* ==========================================
+   EXPENSE LIST
+========================================== */
+
+.expense-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+
+.expense-item {
+
+    background:
+        var(--card);
+
+    padding: 15px;
+
+    border-radius: 16px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    box-shadow:
+        0 4px 15px
+        rgba(0,0,0,.035);
+
+}
+
+
+.expense-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+
+}
+
+
+.expense-icon {
+
+    width: 46px;
+
+    height: 46px;
+
+    flex-shrink: 0;
+
+    border-radius: 13px;
+
+    background:
+        #f1f3f6;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 22px;
+
+}
+
+
+.expense-name {
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+}
+
+
+.expense-details {
+
+    color:
+        var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+.expense-amount {
+
+    font-weight: bold;
+
+    text-align: right;
+
+}
+
+
+.expense-actions {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 3px;
+
+    margin-top: 7px;
+
+}
+
+
+.expense-actions button {
+
+    border: none;
+
+    background: none;
+
+    padding: 4px;
+
+    font-size: 16px;
+
+}
+
+
+/* ==========================================
+   REPORTS
+========================================== */
+
+.report-selector {
+
+    margin-bottom: 15px;
+
+}
+
+
+.report-selector label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 13px;
+
+    color:
+        var(--muted);
+
+}
+
+
+.report-total {
+
+    background:
+        var(--card);
+
+    padding: 23px;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.report-total span {
+
+    color:
+        var(--muted);
+
+}
+
+
+.report-total strong {
+
+    font-size: 29px;
+
+}
+
+
+.chart-card,
+.insight-card {
+
+    background:
+        var(--card);
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    margin-top: 15px;
+
+}
+
+
+.chart-card h3,
+.insight-card h3 {
+
+    margin-top: 0;
+
+}
+
+
+/* ==========================================
+   CHARTS
+========================================== */
+
+.chart-row {
+
+    margin-bottom: 17px;
+
+}
+
+
+.chart-row-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 7px;
+
+}
+
+
+.chart-track,
+.food-bar {
+
+    height: 9px;
+
+    background:
+        #edf0f4;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+
+.chart-fill,
+.food-bar-fill {
+
+    height: 100%;
+
+    background:
+        #253248;
+
+    border-radius: 20px;
+
+    transition:
+        width .4s;
+
+}
+
+
+.daily-chart-container {
+
+    overflow-x: auto;
+
+}
+
+
+.daily-chart {
+
+    min-width: max-content;
+
+    min-height: 220px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 10px;
+
+    padding:
+        20px 10px 5px;
+
+}
+
+
+.daily-column {
+
+    width: 42px;
+
+    height: 190px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+}
+
+
+.daily-amount {
+
+    font-size: 10px;
+
+    margin-bottom: 4px;
+
+    writing-mode: vertical-rl;
+
+    transform:
+        rotate(180deg);
+
+}
+
+
+.daily-bar {
+
+    width: 28px;
+
+    background:
+        #253248;
+
+    border-radius:
+        6px 6px 0 0;
+
+}
+
+
+.daily-date {
+
+    margin-top: 7px;
+
+    color:
+        var(--muted);
+
+    font-size: 11px;
+
+}
+
+
+/* ==========================================
+   FOOD
+========================================== */
+
+.food-item {
+
+    margin-bottom: 16px;
+
+}
+
+
+.food-item-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 6px;
+
+}
+
+
+.food-item-name {
+
+    font-weight: 600;
+
+}
+
+
+.food-item-amount {
+
+    font-weight: bold;
+
+}
+
+
+/* ==========================================
+   INVESTMENTS
+========================================== */
+
+.investment-summary {
+
+    background:
+        var(--card);
+
+    padding: 18px;
+
+    border-radius: 16px;
+
+    margin-bottom: 10px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+
+.investment-summary span {
+
+    color:
+        var(--muted);
+
+}
+
+
+.investment-tabs {
+
+    display: flex;
+
+    gap: 7px;
+
+    overflow-x: auto;
+
+    margin: 20px 0;
+
+}
+
+
+.investment-tab {
+
+    white-space: nowrap;
+
+    padding:
+        11px 15px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 10px;
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+}
+
+
+.investment-tab.active {
+
+    background:
+        var(--primary);
+
+    color: white;
+
+}
+
+
+.investment-item {
+
+    background:
+        var(--card);
+
+    padding: 17px;
+
+    border-radius: 16px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.investment-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.investment-name {
+
+    font-weight: bold;
+
+}
+
+
+.investment-type {
+
+    color:
+        var(--muted);
+
+    font-size: 12px;
+
+    margin-top: 4px;
+
+}
+
+
+.investment-values {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+
+.investment-value-box {
+
+    background:
+        #f5f6f8;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+}
+
+
+.investment-value-box small {
+
+    display: block;
+
+    color:
+        var(--muted);
+
+    margin-bottom: 4px;
+
+}
+
+
+/* ==========================================
+   SETTINGS
+========================================== */
+
+.settings-card {
+
+    background:
+        var(--card);
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.settings-card h3 {
+
+    margin-top: 0;
+
+}
+
+
+.settings-card p {
+
+    color:
+        var(--muted);
+
+    line-height: 1.5;
+
+}
+
+
+.settings-card input {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 10px;
+
+    margin:
+        7px 0 12px;
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+}
+
+
+.primary-button,
+.secondary-button,
+.danger-button {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border-radius: 10px;
+
+    margin-top: 8px;
+
+    font-weight: bold;
+
+}
+
+
+.primary-button {
+
+    background:
+        var(--primary);
+
+    color: white;
+
+    border: none;
+
+}
+
+
+.secondary-button {
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+    border:
+        1px solid
+        var(--border);
+
+}
+
+
+.danger-button {
+
+    background:
+        #fff3f2;
+
+    color:
+        var(--danger);
+
+    border:
+        1px solid
+        #ffd6d2;
+
+}
+
+
+.switch-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 12px 0;
+
+    border-bottom:
+        1px solid
+        var(--border);
+
+}
+
+
+.sync-status {
+
+    margin-top: 10px;
+
+    font-size: 13px;
+
+}
+
+
+/* ==========================================
+   FILE BUTTON
+========================================== */
+
+.file-button {
+
+    display: block;
+
+    text-align: center;
+
+    padding: 13px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 10px;
+
+    margin-top: 8px;
+
+    cursor: pointer;
+
+}
+
+
+.file-button input {
+
+    display: none;
+
+}
+
+
+/* ==========================================
+   MODAL
+========================================== */
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(0,0,0,.58);
+
+    z-index: 1000;
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+}
+
+
+.modal-box {
+
+    max-width: 520px;
+
+    margin: 30px auto;
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+    padding: 22px;
+
+    border-radius: 20px;
+
+}
+
+
+.modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 18px;
+
+}
+
+
+.modal-header h2 {
+
+    margin: 0;
+
+}
+
+
+.close-button {
+
+    border: none;
+
+    background:
+        #f0f2f4;
+
+    color:
+        #111827;
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+
+}
+
+
+.modal-box label {
+
+    display: block;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    margin-top: 13px;
+
+    margin-bottom: 6px;
+
+}
+
+
+.modal-box input,
+.modal-box select,
+.modal-box textarea {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border:
+        1px solid
+        var(--border);
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    background:
+        var(--card);
+
+    color:
+        var(--text);
+
+}
+
+
+.modal-box textarea {
+
+    min-height: 80px;
+
+    resize: vertical;
+
+}
+
+
+.form-buttons {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+}
+
+
+.cancel-button,
+.save-button {
+
+    padding: 13px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+}
+
+
+.cancel-button {
+
+    background:
+        #f0f2f4;
+
+    border: none;
+
+}
+
+
+.save-button {
+
+    background:
+        var(--primary);
+
+    color: white;
+
+    border: none;
+
+}
+
+
+/* ==========================================
+   BOTTOM NAV
+========================================== */
+
+.bottom-nav {
+
+    position: fixed;
+
+    bottom: 0;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    width:
+        min(1100px, 100%);
+
+    background:
+        rgba(255,255,255,.97);
+
+    border-top:
+        1px solid
+        var(--border);
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    z-index: 900;
+
+    padding:
+        8px 5px
+        calc(
+            8px +
+            env(safe-area-inset-bottom)
+        );
+
+}
+
+
+.nav-item {
+
+    background: none;
+
+    border: none;
+
+    color:
+        #687386;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 4px;
+
+    padding: 5px;
+
+}
+
+
+.nav-item span {
+
+    font-size: 20px;
+
+}
+
+
+.nav-item small {
+
+    font-size: 10px;
+
+}
+
+
+.nav-item.active {
+
+    color:
+        #111827;
+
+    font-weight: bold;
+
+}
+
+
+/* ==========================================
+   EMPTY
+========================================== */
+
+.no-expenses {
+
+    text-align: center;
+
+    color:
+        var(--muted);
+
+    padding: 25px;
+
+}
+
+
+/* ==========================================
+   DARK MODE
+========================================== */
+
+body.dark-theme {
+
+    --background: #0f1117;
+
+    --card: #181b23;
+
+    --text: #f3f4f6;
+
+    --muted: #9ca3af;
+
+    --border: #2b303b;
+
+    --primary: #f3f4f6;
+
+}
+
+
+body.dark-theme .add-expense {
+
+    background: #f3f4f6;
+
+    color: #111827;
+
+}
+
+
+body.dark-theme .expense-icon,
+body.dark-theme .category-icon {
+
+    background: #20242d;
+
+}
+
+
+body.dark-theme .chart-track,
+body.dark-theme .food-bar {
+
+    background: #303641;
+
+}
+
+
+body.dark-theme .chart-fill,
+body.dark-theme .food-bar-fill,
+body.dark-theme .daily-bar {
+
+    background: #d1d5db;
+
+}
+
+
+body.dark-theme .bottom-nav {
+
+    background:
+        rgba(24,27,35,.97);
+
+}
+
+
+body.dark-theme .nav-item {
+
+    color: #9ca3af;
+
+}
+
+
+body.dark-theme .nav-item.active {
+
+    color: white;
+
+}
+
+
+body.dark-theme .secondary-button {
+
+    background: #20242d;
+
+}
+
+
+body.dark-theme .investment-tab.active {
+
+    background: #f3f4f6;
+
+    color: #111827;
+
+}
+
+
+body.dark-theme .investment-value-box {
+
+    background: #20242d;
+
+}
+
+
+body.dark-theme .close-button,
+body.dark-theme .cancel-button {
+
+    background: #292e38;
+
+    color: white;
+
+}
+
+
+body.dark-theme .clear-search {
+
+    background: #343a46;
+
+    color: white;
+
+}
+
+
+body.dark-theme .danger-button {
+
+    background: #351c1c;
+
+    border-color: #5b2929;
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .summary {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .categories {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .filters {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .investment-values {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .header {
+
+        padding:
+            20px 15px;
+
+    }
+
+
+    .header h1 {
+
+        font-size: 25px;
+
+    }
+
+
+    .page-section {
+
+        padding:
+            0 15px;
+
+    }
+
+
+    .summary-card {
+
+        padding: 15px;
+
+    }
+
+
+    .summary-card strong {
+
+        font-size: 19px;
+
+    }
+
+
+    .category-card {
+
+        padding: 14px;
+
+    }
+
+
+    .expense-item {
+
+        padding: 12px;
+
+    }
+
+
+    .search-box input {
+
+        height: 48px;
+
+    }
+
+}
+/* ==========================================
+   ✨ EXPENSE TRACKER ANIMATIONS
+========================================== */
+
+/* Smooth overall theme transition */
+
+body,
+.summary-card,
+.category-card,
+.budget-card,
+.expense-item,
+.chart-card,
+.insight-card,
+.settings-card,
+.investment-summary,
+.investment-item,
+.modal-box,
+.search-box input,
+.filters select,
+.bottom-nav {
+
+    transition:
+        background-color .3s ease,
+        color .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease,
+        transform .2s ease;
+
+}
+
+
+/* ==========================================
+   PAGE ENTRANCE
+========================================== */
+
+.active-section {
+
+    animation:
+        pageFadeIn .35s ease both;
+
+}
+
+
+@keyframes pageFadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   DASHBOARD CARDS
+========================================== */
+
+.summary-card {
+
+    animation:
+        cardAppear .45s ease both;
+
+}
+
+
+.summary-card:nth-child(1) {
+
+    animation-delay: .05s;
+
+}
+
+
+.summary-card:nth-child(2) {
+
+    animation-delay: .10s;
+
+}
+
+
+.summary-card:nth-child(3) {
+
+    animation-delay: .15s;
+
+}
+
+
+.summary-card:nth-child(4) {
+
+    animation-delay: .20s;
+
+}
+
+
+@keyframes cardAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(14px)
+            scale(.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   CATEGORY CARDS
+========================================== */
+
+.category-card {
+
+    animation:
+        categoryAppear .45s ease both;
+
+}
+
+
+.category-card:nth-child(1) {
+    animation-delay: .05s;
+}
+
+.category-card:nth-child(2) {
+    animation-delay: .10s;
+}
+
+.category-card:nth-child(3) {
+    animation-delay: .15s;
+}
+
+.category-card:nth-child(4) {
+    animation-delay: .20s;
+}
+
+.category-card:nth-child(5) {
+    animation-delay: .25s;
+}
+
+.category-card:nth-child(6) {
+    animation-delay: .30s;
+}
+
+
+@keyframes categoryAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(12px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   HOVER EFFECTS
+   Only for devices that support hover
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .summary-card:hover {
+
+        transform:
+            translateY(-4px);
+
+        box-shadow:
+            0 10px 25px
+            rgba(0,0,0,.08);
+
+    }
+
+
+    .category-card:hover {
+
+        transform:
+            translateY(-4px);
+
+        box-shadow:
+            0 10px 25px
+            rgba(0,0,0,.08);
+
+    }
+
+
+    .expense-item:hover {
+
+        transform:
+            translateX(3px);
+
+        box-shadow:
+            0 8px 22px
+            rgba(0,0,0,.07);
+
+    }
+
+
+    .investment-item:hover {
+
+        transform:
+            translateY(-3px);
+
+        box-shadow:
+            0 8px 22px
+            rgba(0,0,0,.07);
+
+    }
+
+}
+
+
+/* ==========================================
+   BUTTON PRESS EFFECT
+========================================== */
+
+button {
+
+    transition:
+        transform .15s ease,
+        opacity .15s ease,
+        box-shadow .2s ease;
+
+}
+
+
+button:active {
+
+    transform:
+        scale(.96);
+
+}
+
+
+.add-expense:active {
+
+    transform:
+        scale(.98);
+
+}
+
+
+/* ==========================================
+   ADD EXPENSE BUTTON
+========================================== */
+
+.add-expense {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+.add-expense::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    width: 0;
+
+    height: 0;
+
+    background:
+        rgba(255,255,255,.18);
+
+    border-radius: 50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    transition:
+        width .45s ease,
+        height .45s ease;
+
+}
+
+
+.add-expense:active::after {
+
+    width: 350px;
+
+    height: 350px;
+
+}
+
+
+/* ==========================================
+   MODAL ANIMATION
+========================================== */
+
+.modal {
+
+    animation:
+        modalBackground .25s ease both;
+
+}
+
+
+.modal-box {
+
+    animation:
+        modalOpen .3s
+        cubic-bezier(
+            .2,
+            .8,
+            .2,
+            1
+        )
+        both;
+
+}
+
+
+@keyframes modalBackground {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+@keyframes modalOpen {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(25px)
+            scale(.95);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   EXPENSE LIST ANIMATION
+========================================== */
+
+.expense-item {
+
+    animation:
+        expenseAppear .35s ease both;
+
+}
+
+
+@keyframes expenseAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateX(-12px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   INVESTMENT ANIMATION
+========================================== */
+
+.investment-item {
+
+    animation:
+        investmentAppear .4s ease both;
+
+}
+
+
+@keyframes investmentAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(12px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   CHART ANIMATION
+========================================== */
+
+.chart-fill,
+.food-bar-fill {
+
+    transform-origin:
+        left center;
+
+    animation:
+        chartGrow .8s
+        cubic-bezier(
+            .2,
+            .8,
+            .2,
+            1
+        )
+        both;
+
+}
+
+
+@keyframes chartGrow {
+
+    from {
+
+        transform:
+            scaleX(0);
+
+    }
+
+    to {
+
+        transform:
+            scaleX(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   DAILY BAR ANIMATION
+========================================== */
+
+.daily-bar {
+
+    transform-origin:
+        bottom center;
+
+    animation:
+        barGrow .7s
+        cubic-bezier(
+            .2,
+            .8,
+            .2,
+            1
+        )
+        both;
+
+}
+
+
+@keyframes barGrow {
+
+    from {
+
+        transform:
+            scaleY(0);
+
+    }
+
+    to {
+
+        transform:
+            scaleY(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   SEARCH BOX
+========================================== */
+
+.search-box input:focus {
+
+    transform:
+        translateY(-1px);
+
+}
+
+
+/* ==========================================
+   ACTIVE NAVIGATION
+========================================== */
+
+.nav-item.active span {
+
+    animation:
+        navPop .3s ease;
+
+}
+
+
+@keyframes navPop {
+
+    0% {
+
+        transform:
+            scale(1);
+
+    }
+
+    50% {
+
+        transform:
+            scale(1.18);
+
+    }
+
+    100% {
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+   DARK MODE BUTTON
+========================================== */
+
+#themeButton {
+
+    transition:
+        transform .2s ease,
+        background-color .3s ease;
+
+}
+
+
+#themeButton:active {
+
+    transform:
+        scale(.97);
+
+}
+
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.no-expenses {
+
+    animation:
+        emptyFade .5s ease;
+
+}
+
+
+@keyframes emptyFade {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION
+   Accessibility
+========================================== */
+
+@media (
+    prefers-reduced-motion: reduce
+) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration:
+            .01ms !important;
+
+        animation-iteration-count:
+            1 !important;
+
+        transition-duration:
+            .01ms !important;
+
+        scroll-behavior:
+            auto !important;
+
+    }
+
+}
